@@ -1,0 +1,34 @@
+{
+  "dev": {
+    "host": "root@148.230.72.122",
+    "label": "hostinger-vps",
+    "services": [
+      {
+        "name": "db",
+        "localPort": 5432,
+        "remotePort": 15432
+      },
+      {
+        "name": "cache",
+        "localPort": 6379,
+        "remotePort": 16379
+      }
+    ]
+  },
+  "prod": {
+    "host": "root@148.230.72.122",
+    "label": "hostinger-vps",
+    "services": [
+      {
+        "name": "db",
+        "localPort": 5432,
+        "remotePort": 25432
+      },
+      {
+        "name": "cache",
+        "localPort": 6379,
+        "remotePort": 26379
+      }
+    ]
+  }
+}

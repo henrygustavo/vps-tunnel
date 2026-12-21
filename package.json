@@ -1,9 +1,18 @@
 {
-  "name": "vps-tunnel",
+  "name": "tunnel",
   "version": "0.1.0",
-  "description": "Placeholder for the vps-tunnel console app — currently prints hello-world",
+  "description": "CLI to open, close and health-check the VPS db/cache SSH tunnels per environment",
+  "bin": {
+    "tunnel": "./src/index.ts"
+  },
   "scripts": {
     "dev": "bun run src/index.ts",
     "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0"
   }
 }
