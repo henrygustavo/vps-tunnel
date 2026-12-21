@@ -1,0 +1,9 @@
+{
+  "name": "vps-tunnel",
+  "version": "0.1.0",
+  "description": "Placeholder for the vps-tunnel console app — currently prints hello-world",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "start": "bun run src/index.ts"
+  }
+}
